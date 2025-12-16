@@ -46,7 +46,6 @@
   "metadata": "angular-onscreen-material-keyboard.metadata.json",
   "sideEffects": false,
   "dependencies": {
-    "tslib": "^2.0.0",
-    "emulate-tab": "^1.2.1"
+    "tslib": "^2.0.0"
   }
 }
