@@ -3,6 +3,11 @@
   "version": "0.6.0",
   "description": "This package is forked from ngx-material-keyboard with bug fixes and additional features.",
   "main": "dist/core/bundles/angular-onscreen-material-keyboard.umd.js",
+  "module": "dist/core/fesm2015/angular-onscreen-material-keyboard.js",
+  "typings": "dist/core/angular-onscreen-material-keyboard.d.ts",
+  "files": [
+    "dist/core"
+  ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/angular-onscreen-material-keyboard.git"
@@ -14,6 +19,7 @@
   },
   "homepage": "https://github.com/angular-onscreen-material-keyboard",
   "scripts": {
+    "prepublishOnly": "npm run build:core",
     "ng": "ng",
     "start": "npm run start:demo",
     "start:demo": "ng serve --host 0.0.0.0 --disable-host-check",
@@ -22,8 +28,7 @@
     "build:demo": "ng build --prod --progress=false --base-href=/demo/",
     "build:docs": "compodoc ./src/core -p ./tsconfig.json --silent --disableCoverage --disablePrivateOrInternalSupport --theme readthedocs --output ./dist/docs",
     "test": "ng test",
-    "lint": "ng lint",
-    "postinstall": "npm rebuild node-sass"
+    "lint": "ng lint"
   },
   "dependencies": {
     "@angular-devkit/architect": "^0.1100.1",
